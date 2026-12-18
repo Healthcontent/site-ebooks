@@ -1,5 +1,5 @@
 # Como práticas de autocuidado impactam a saúde mental.
 
-*Publicado em 2026-12-17*
+*Publicado em 2026-12-18*
 
 Este artigo aborda tópicos relacionados ao bem-estar humano e animal.
